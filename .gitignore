@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+todos.json
+*.undo.json
+*.tmp
+.DS_Store
